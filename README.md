@@ -1,2 +1,0 @@
-# privatka-arseniya
-privatka-arseniya
